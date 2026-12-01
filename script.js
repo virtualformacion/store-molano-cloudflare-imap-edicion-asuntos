@@ -1,7 +1,7 @@
 // ========== USUARIOS AUTORIZADOS ==========
 const USERS = [
     { username: "drop", password: "4551", expiresAt: new Date("2026-12-08"), disabledSubjects: ["Tu código de Netflix","Completa tu solicitud de cambio de contraseña","Completa tu solicitud de restablecimiento de contraseña"] },
-    { username: "reynaldo", password: "0000", expiresAt: new Date("2027-03-27"), disabledSubjects: ["Tu código de Netflix"] },
+    { username: "reynaldo", password: "0000", expiresAt: new Date("2027-03-27"), disabledSubjects: [] },
     { username: "usuario448", password: "spiderman10", expiresAt: new Date("2027-08-13") },
     { username: "vstore", password: "6616", expiresAt: new Date("2026-12-03") },
     { username: "prueba", password: "0000", expiresAt: new Date("2026-11-28") }

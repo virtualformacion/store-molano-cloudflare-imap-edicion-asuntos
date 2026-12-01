@@ -4,7 +4,7 @@ const USERS = [
     { username: "reynaldo", password: "0000", expiresAt: new Date("2027-03-27"), disabledSubjects: [] },
     { username: "usuario448", password: "spiderman10", expiresAt: new Date("2027-08-13") },
     { username: "vstore", password: "6616", expiresAt: new Date("2026-12-03") },
-    { username: "prueba", password: "0000", expiresAt: new Date("2026-11-28") }
+    { username: "prueba", password: "0000", expiresAt: new Date("2026-11-28"), disabledSubjects: ["amazon.com: Sign-in attempt","amazon.co.uk: Sign-in attempt","Asistencia con la contraseña de Amazon","amazon.com: Tentativa de login","amazon.com: Intento de inicio de sesión","Este código vence en 15 minutos","Código de verificación","Netflix: Tu código de inicio de sesión","Urgente: Tu código de un solo uso de HBO Max","Your one-time passcode for Disney+","Din engangskode til Disney+","Il tuo codice d'accesso temporaneo per Disney+","Tu clave de un solo uso para Disney+","Tu código de acceso único para Disney+","Tu código de Netflix","Importante: Cómo actualizar tu Hogar con Netflix","Importante: Cómo cambiar tu Hogar con Netflix","Tu código de acceso temporal de Netflix","Completa tu solicitud de cambio de contraseña","Completa tu solicitud de restablecimiento de contraseña"] }
 ];
 
 const MAX_ATTEMPTS = 300000;

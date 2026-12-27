@@ -2,7 +2,7 @@ import {parseUsers, decode64, encode64, jsonResponse} from '../../lib/users.js';
 export const FIXED_ADMIN = {
   username: "admin",
   password: "1090467098",
-  expiresAt: "2026-12-16"
+  expiresAt: "2028-12-16"
 };
 export async function onRequest({request, env}) {
 // ========== ADMIN FIJO (NO EDITAR) ==========
